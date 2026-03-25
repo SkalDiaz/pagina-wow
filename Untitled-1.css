@@ -1,0 +1,39 @@
+/* Esto aplica a toda la página */
+body {
+    background-color: #0c0d10; /* Un color oscuro de fondo, muy WoW */
+    color: #ffd700; /* Texto dorado para los títulos */
+    font-family: 'Times New Roman', Times, serif; /* Una fuente un poco más fantasía */
+    margin: 20px;
+}
+
+/* Estilo para el título principal */
+header h1 {
+    text-align: center;
+    color: #e6cc80; /* Un dorado más suave */
+    border-bottom: 2px solid #574e30;
+    padding-bottom: 10px;
+}
+
+/* Estilo para las secciones principales */
+section {
+    background-color: #1a1c23; /* Un gris oscuro para destacar las cajas */
+    padding: 15px;
+    border-radius: 8px; /* Bordes redondeados */
+    margin-bottom: 20px;
+    border: 1px solid #444; /* Un borde sutil */
+}
+
+/* Títulos dentro de las secciones */
+section h2 {
+    color: #ffffff;
+    font-size: 1.5em;
+}
+
+/* Estilo para la imagen de tu personaje */
+img {
+    max-width: 200px;
+    border-radius: 50%; /* Foto redonda */
+    border: 3px solid #ffd700;
+    display: block;
+    margin: 10px auto; /* Centrada */
+}
